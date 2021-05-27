@@ -3,22 +3,34 @@
 ## 1. install
 
 ```
-npm install vue-faui-user-fe 
+npm install vuetify-nav 
 
 # or
 
-yarn add vue-faui-user-fe
+yarn add vuetify-nav
 ```
 
 ## 2. basic usage
-Just set <Navbar/> component to your App.vue file as follows:
+In your ``App.vue`` file, follow the steps below:
+
+- 1. import vuetify-nav
+aaa
+
+- 2. export component
+bbb
+
+- 3. prepare "links" as an array of icon, text, and route sets.
+ccc
+
+- 4. use component with "titleStr" and "links" property
+ccc
 
 ```
 <template>
 
   <v-app>
 
-    <!-- 1. use component with "titleStr" and "links" property -->
+    <!-- 4. use component with "titleStr" and "links" property -->
     <Navbar titleStr="Demo App" :links="links" />
 
   </v-app>
@@ -26,17 +38,17 @@ Just set <Navbar/> component to your App.vue file as follows:
 </template>
 
 <script>
-// 2. import vuetify-nav
+// 1. import vuetify-nav
 import {Navbar} from 'vuetify-nav'
 
 export default {
 
-  // 3. export component
+  // 2. export component
   components: { Navbar},
 
   data: () => ({
 
-    // 4. prepare "links" as an array of icon, text, and route sets.
+    // 3. prepare "links" as an array of icon, text, and route sets.
     links: [
       { icon: 'home', text: 'Home', route: '/'},
       { icon: 'face', text: 'Account', route: '/account'},
