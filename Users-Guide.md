@@ -11,7 +11,7 @@ yarn add vuetify-nav
 ```
 
 ## 2. basic usage
-In your ``App.vue`` file, follow the steps below:
+At your ``App.vue`` file, follow the steps below:
 
 1. import vuetify-nav  
 Import it with appropriate name like ``Navbar``.
