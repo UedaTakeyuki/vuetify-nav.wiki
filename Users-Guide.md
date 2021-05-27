@@ -13,20 +13,20 @@ yarn add vuetify-nav
 ## 2. basic usage
 At your ``App.vue`` file, follow the steps below:
 
-1. import vuetify-nav  
+1. **Import vuetify-nav**  
 Import it with appropriate name like ``Navbar``.
 
-2. export component  
+2. **Export component**  
 Export it as the name imported.
 
-3. prepare "links" as an array of icon, text, and route sets.  
+3. **Prepare "links" as an array of icon, text, and route sets.**  
 The array "links" will be seed of the creating navigation drawer and dropdown menu. The element of links is the object with following members:
 
 - icon: material icon name for the list. 
 - text: text string of the list.
 - route: path to link
 
-4. use component with "titleStr" and "links" property  
+4. **Use component with "titleStr" and "links" property**  
 Set links mentioned above as "links" prop.
 The "titleStr" prop will be used as toolbar title.
 
