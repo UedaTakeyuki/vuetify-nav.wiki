@@ -22,9 +22,9 @@ Export it as the name imported.
 3. **Prepare "links" as an array of icon, text, and route sets.**  
 The array "links" will be seed of the creating navigation drawer and dropdown menu. The element of links is the object with following members:
 
-- icon: material icon name for the list. 
-- text: text string of the list.
-- route: path to link
+ - icon: material icon name for the list. 
+ - text: text string of the list.
+ - route: path to link
 
 4. **Use component with "titleStr" and "links" property**  
 Set links mentioned above as "links" prop.
