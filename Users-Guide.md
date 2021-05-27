@@ -13,17 +13,19 @@ yarn add vuetify-nav
 ## 2. basic usage
 In your ``App.vue`` file, follow the steps below:
 
-- 1. import vuetify-nav
-aaa
+1. import vuetify-nav  
+Import it with appropriate name like ``Navbar``.
 
-- 2. export component
+2. export component  
 bbb
 
-- 3. prepare "links" as an array of icon, text, and route sets.
+3. prepare "links" as an array of icon, text, and route sets.  
 ccc
 
-- 4. use component with "titleStr" and "links" property
+4. use component with "titleStr" and "links" property  
 ccc
+
+refer to the code below:
 
 ```
 <template>
