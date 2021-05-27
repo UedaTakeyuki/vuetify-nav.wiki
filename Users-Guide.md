@@ -71,9 +71,9 @@ Instead basic toolbar mentioned above, you can make your custom toolbar with ``t
 You can path your defined ``</v-toolbar-title>`` to ``title`` slot.
 For ``menu`` slot, you can path multiple combinations of the following elements:
 
-- <v-menu>
-- <v-btn>
-- <v-spacer>
+- ``<v-menu>``
+- ``<v-btn>``
+- ``<v-spacer>``
 
 Refer following sample Implementation.
 
