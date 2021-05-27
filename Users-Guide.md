@@ -17,13 +17,18 @@ In your ``App.vue`` file, follow the steps below:
 Import it with appropriate name like ``Navbar``.
 
 2. export component  
-bbb
+Export it as the name imported.
 
 3. prepare "links" as an array of icon, text, and route sets.  
-ccc
+The array "links" will be seed of the creating navigation drawer and dropdown menu. The element of links is the object with following members:
+
+- icon: material icon name for the list. 
+- text: text string of the list.
+- route: path to link
 
 4. use component with "titleStr" and "links" property  
-ccc
+Set links mentioned above as "links" prop.
+The "titleStr" prop will be used as toolbar title.
 
 refer to the code below:
 
@@ -57,6 +62,71 @@ export default {
       { icon: 'shop', text: 'Purchase', route: '/purchase'},
     ]
   }),
+};
+</script>
+```
+
+## 3. Custome toolbar
+Instead basic toolbar mentioned above, you can make your custom toolbar with ``title `` slot and ``menu `` slot.
+You can path your defined ``</v-toolbar-title>`` to ``title`` slot.
+For ``menu`` slot, you can path multiple combinations of the following elements:
+
+- <v-menu>
+- <v-btn>
+- <v-spacer>
+
+Refer following sample Implementation.
+
+```
+<template>
+  <v-app>
+    <Navbar>
+      <template v-slot:title>
+        <v-toolbar-title class="grey--text">
+          <span class="font-weight-light">Sample</span>
+          <span>App</span>
+        </v-toolbar-title> 
+      </template>
+      <template v-slot:menu>
+        <v-spacer></v-spacer>
+        <v-menu offset-y>
+          <template v-slot:activator="{ on }">
+          <v-btn text v-on="on">
+            <v-icon left>expand_more</v-icon>
+            <span>Menu</span>
+          </v-btn>
+          </template>
+          <v-list>
+            <v-list-item v-for="link in links" :key="link.text" router :to="link.route">
+              <v-list-item-title>{{ link.text }}</v-list-item-title>
+            </v-list-item>
+          </v-list>
+        </v-menu>
+        <v-btn text>
+          <span>Sign Out</span>
+          <v-icon right>exit_to_app</v-icon>
+        </v-btn>
+      </template>
+    </Navbar>
+    <Login/>
+    <v-content>
+      <router-view></router-view>
+    </v-content>
+  </v-app>
+</template>
+
+<script>
+import {Navbar} from 'vuetify-nav'
+export default {
+  name: 'App',
+  components: { Navbar},
+  data: () => ({
+    links: [
+      { icon: 'home', text: 'Home', route: '/'},
+      { icon: 'face', text: 'Account', route: '/account'},
+      { icon: 'shop', text: 'Purchase', route: '/purchase'},
+    ]
+  })
 };
 </script>
 ```
