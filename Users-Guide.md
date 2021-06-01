@@ -66,8 +66,50 @@ export default {
 </script>
 ```
 
-## 3. Custome toolbar
-Instead basic toolbar mentioned above, you can make your custom toolbar with ``title `` slot and ``menu `` slot.
+## 3. Merge account setting menu of [vue-faui-user-fe](https://www.npmjs.com/package/vue-faui-user-fe)
+You can merge the account setting menu of [vue-faui-user-fe](https://www.npmjs.com/package/vue-faui-user-fe) just following steps on your ``App.vue`` file.
+
+1. import AccountRoutes from 'vue-faui-user-fe'.
+2. Add ``AccountRoutes.menuItem`` in the ``links`` array.
+
+### sample App.vue
+### sample App.vue
+```vue
+<template>
+  <v-app>
+    <Navbar titleStr="Demo App" :links="links">
+    </Navbar>
+    <Login ref="login"/>
+    <v-content>
+      <router-view></router-view>
+    </v-content>
+  </v-app>
+</template>
+
+<script>
+import {AccountRoutes, PurchaseRoutes, Login} from 'vue-faui-user-fe'
+import {Navbar} from 'vuetify-nav'
+//import Login from '@/components/Login'
+export default {
+  name: 'App',
+  components: { Navbar, Login },
+  data: () => ({
+        links: [
+      { icon: 'home', text: 'Home', route: '/'},
+      AccountRoutes.menuItem,
+    ]
+  }),
+  created(){
+    AccountRoutes.init()
+  }
+};
+</script>
+```
+
+For more detail refer to the [vue-faui-user-fe](https://github.com/UedaTakeyuki/vue-faui-user-fe/wiki/How-to-setup-v1.1#5-in-case-you-are-using-vuetify-nav-add-account-menu-into-navigation) document.
+
+## 4. Custome toolbar
+Instead of basic toolbar mentioned above, you can make your custom toolbar with ``title `` slot and ``menu `` slot.
 You can path your defined ``</v-toolbar-title>`` to ``title`` slot.
 For ``menu`` slot, you can path multiple combinations of the following elements:
 
