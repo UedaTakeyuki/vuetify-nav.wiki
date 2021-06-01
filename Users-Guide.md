@@ -66,7 +66,7 @@ export default {
 </script>
 ```
 
-## 3. Merge account setting menu of [vue-faui-user-fe](https://www.npmjs.com/package/vue-faui-user-fe)
+## 3. Import the account setting menu of [vue-faui-user-fe](https://www.npmjs.com/package/vue-faui-user-fe)
 You can merge the account setting menu of [vue-faui-user-fe](https://www.npmjs.com/package/vue-faui-user-fe) just following steps on your ``App.vue`` file.
 
 1. import AccountRoutes from 'vue-faui-user-fe'.
