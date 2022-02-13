@@ -174,7 +174,7 @@ export default {
 ```
 
 ## .5 using material Icon
-To use material Icon, you need to add **google Material+Icons fonts** on your ``index.html`` file on the ``public`` folder as follow.
+To use material Icon, you need to add google **Material+Icons** fonts link on your ``index.html`` file on the ``public`` folder as follows.
 
 ```
 <html lang="en">
