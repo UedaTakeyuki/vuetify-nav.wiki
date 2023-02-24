@@ -75,3 +75,8 @@ module.exports = {
   }
 }
 ```
+
+4. Initialize vue-router & vuetify
+* An example of [router initialization](https://github.com/UedaTakeyuki/vuetify-nav/blob/Vue2/examples/cdn/src/router/index.js).
+* An example of [vuetify initialization](https://github.com/UedaTakeyuki/vuetify-nav/blob/Vue2/examples/cdn/src/plugins/vuetify.js)
+* An example of [main.js](https://github.com/UedaTakeyuki/vuetify-nav/blob/Vue2/examples/cdn/src/main.js) to use above initializations.
